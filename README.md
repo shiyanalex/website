@@ -1,1 +1,1 @@
-Inspired by this guy's [website](https://www.harssh.xyz/).
+Inspired by Harsh's [website](https://www.harssh.xyz/).
