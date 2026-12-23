@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aleksandr Shiian — AI Developer &amp; Builder</title>
+    <meta
+      name="description"
+      content="Personal mini-site and journey log of Aleksandr Shiian — AI Developer & Product Builder based in Moscow."
+    />
+    <meta property="og:title" content="Aleksandr Shiian — AI Developer & Builder" />
+    <meta
+      property="og:description"
+      content="Personal mini-site, selected work, and top-to-bottom journey of Aleksandr Shiian."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a0a0a" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a0a0a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='ui-sans-serif,system-ui,-apple-system,sans-serif' font-size='34' font-weight='700' fill='%23fafafa'%3Ea.%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (stored === 'dark' || (!stored && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div id="app" class="shell"></div>
+    <script defer src="./data/about.js"></script>
+    <script defer src="./data/journey.js"></script>
+    <script defer src="./data/projects.js"></script>
+    <script defer src="./data/ui.js"></script>
+    <script defer src="./app.js"></script>
+  </body>
+</html>
