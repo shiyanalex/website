@@ -27,7 +27,7 @@ window.SITE_DATA.profile = {
   },
   email: 'shiyanalex89@gmail.com',
   // Замени на ссылку на PDF / Google Drive, если захочешь другую версию резюме.
-  resumeUrl: 'https://hh.ru/resume/ac86a4b9ff118d7e910039ed1f624158636c31',
+  resumeUrl: 'https://hh.ru/resume/af5d1a07ff114890e50039ed1f45503165374f',
   telegram: {
     handle: '@ashiian',
     url: 'https://t.me/ashiian',
@@ -46,15 +46,19 @@ window.SITE_DATA.profile = {
   },
   bio: {
     en: [
-      "Hey, I'm Aleksandr — studying Applied Math & CS at RUDN in Moscow and building practical tools with Python, web tech, and modern AI-agent workflows (T3 Code, Antigravity, MCP, LLMs).",
-      "I don't believe in cranking out throwaway portfolio clones when solid tools already exist. It makes way more sense to start from real friction, talk to actual people, and ship working prototypes fast.",
-      "Short arc: CS in Warsaw (PJAIT) → Applied Math & CS in Moscow (RUDN) → live event ops & indie AI builds → launching a 300-sales/day internal micro-store during military service → finishing in the top 34 of School 21's pilot Python & AI intensive.",
+      "Hey, I'm Alex (fibzy on the internet).\nCurrently studying Math & CS at RUDN in Moscow.",
+      'My goal for 2027 is to build something useful for 1,000 people.',
+      'Currently helping out with Poly Music - a free, open-source music streaming app that pulls music from different platforms into one place.',
     ],
     ru: [
-      'Привет, я Александр — учусь на ПМИ в РУДН (Москва) и собираю прикладные инструменты на Python, вебе и современных AI-агентских воркфлоу (T3 Code, Antigravity, MCP, LLM).',
-      'Не вижу смысла плодить однотипные пет-проекты ради галочки, когда готовые решения уже существуют. Куда честнее отталкиваться от реальной задачи, говорить с живыми людьми и быстро доводить идею до рабочего прототипа.',
-      'Короткий маршрут: CS в Варшаве (PJAIT) → ПМИ в Москве (РУДН) → операционка на ивентах и первые AI-прототипы → запуск торговой точки до 300 продаж/день во время службы → топ-34 финалистов пилотного интенсива Школы 21 по Python и ИИ.',
+      'Привет, я Саша (или fibzy).\nСейчас учусь в РУДН на ПМИ.',
+      'Цель на 2027 год - сделать что-то полезное для 1 000 человек.',
+      'Сейчас помогаю с Poly Music - бесплатным open-source приложением для стриминга музыки, которое собирает треки с разных платформ в одном месте.',
     ],
+  },
+  tagline: {
+    en: 'Embrace AI to fight back against enshittification',
+    ru: 'Используй AI, чтобы бороться с эншиттификацией',
   },
   now: {
     en: [

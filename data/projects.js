@@ -5,15 +5,83 @@ window.SITE_DATA = window.SITE_DATA || {};
 
 window.SITE_DATA.projects = [
   {
-    id: 'school-21-mcp-agent',
+    id: 'quiz-breaker',
     index: '01',
+    title: { en: 'QuizBreaker', ru: 'QuizBreaker' },
+    year: '2026',
+    yearGroup: '2026',
+    featured: true,
+    status: { en: 'Live', ru: 'Работает' },
+    description: {
+      en: 'macOS app that answers quiz questions in seconds, without copying text or switching windows.',
+      ru: 'macOS-приложение, которое даёт ответ на вопрос из теста или квиза за пару секунд, без копирования текста и переключения между окнами.',
+    },
+    tags: ['Rust', 'GPUI', 'Apple Vision', 'LLM'],
+    links: [
+      {
+        label: { en: 'GitHub', ru: 'GitHub' },
+        href: 'https://github.com/shiyanalex/quiz-breaker',
+        kind: 'github',
+      },
+    ],
+  },
+  {
+    id: 'connections-ru',
+    index: '02',
+    title: { en: 'Connections RU', ru: 'Connections RU' },
+    year: '2025',
+    yearGroup: '2025',
+    featured: true,
+    status: { en: 'Live', ru: 'Работает' },
+    description: {
+      en: 'Russian version of the NYT Connections word game with automated puzzle generation via Gemini API.',
+      ru: 'Русскоязычная версия игры Connections от NYT с автоматической генерацией игровых данных через Gemini API.',
+    },
+    tags: ['Gemini API', 'REST API'],
+    links: [
+      {
+        label: { en: 'Live', ru: 'Сайт' },
+        href: 'https://ruconnections.ai.studio/',
+        kind: 'live',
+      },
+    ],
+  },
+  {
+    id: 'proxy-toggle',
+    index: '03',
+    title: { en: 'Proxy Toggle', ru: 'Proxy Toggle' },
+    year: '2026',
+    yearGroup: '2026',
+    featured: true,
+    status: { en: 'Open Source', ru: 'Open Source' },
+    description: {
+      en: 'Chrome extension for switching proxies 750+ users, 5 ★',
+      ru: 'Chrome-расширение для переключения прокси 750+ пользователей, 5 ★',
+    },
+    tags: ['JavaScript', 'Chrome MV3', 'Open Source'],
+    links: [
+      {
+        label: { en: 'Store', ru: 'Магазин' },
+        href: 'https://chromewebstore.google.com/detail/ekagghaoemndolipclfalfpjfdjjodck',
+        kind: 'live',
+      },
+      {
+        label: { en: 'GitHub', ru: 'GitHub' },
+        href: 'https://github.com/aziphale/proxy-toggle',
+        kind: 'github',
+      },
+    ],
+  },
+  {
+    id: 'school-21-mcp-agent',
+    index: '04',
     title: {
       en: 'School 21: MCP Server & AI Agent',
       ru: 'Школа 21: MCP-сервер и AI-агент',
     },
     year: '2026',
     yearGroup: '2026',
-    featured: true,
+    featured: false,
     status: { en: 'Milestone', ru: 'Интенсив' },
     description: {
       en: 'Custom Model Context Protocol server and 5-tool Python AI agent built during the pilot Python & AI intensive (top 34 of 100+), alongside Lichess CJM and cohort analytics.',
@@ -23,37 +91,16 @@ window.SITE_DATA.projects = [
     links: [],
   },
   {
-    id: 'connections-ru',
-    index: '02',
-    title: { en: 'Connections RU', ru: 'Connections RU' },
-    year: '2025',
-    yearGroup: '2025',
-    featured: true,
-    status: { en: 'Demo', ru: 'Демо' },
-    description: {
-      en: 'Russian client-server adaptation of the NYT Connections word game with automated puzzle generation via Gemini REST API and prompt engineering.',
-      ru: 'Русскоязычная клиент-серверная версия игры Connections от NYT с автоматической генерацией головоломок через Gemini REST API и промпт-инжиниринг.',
-    },
-    tags: ['Gemini API', 'REST API', 'Prompt Engineering'],
-    links: [
-      {
-        label: { en: 'Demo', ru: 'Демо' },
-        href: 'https://x.com/ImFibzy/status/1923163806059905313',
-        kind: 'demo',
-      },
-    ],
-  },
-  {
     id: 'notion-text-splitter',
-    index: '03',
+    index: '05',
     title: { en: 'Notion Text Splitter', ru: 'Notion Text Splitter' },
     year: '2025',
     yearGroup: '2025',
-    featured: true,
+    featured: false,
     status: { en: 'Live', ru: 'Работает' },
     description: {
       en: 'Lightweight web utility that breaks long walls of text into clean Notion-ready blocks to remove manual copy-paste formatting. Deployed on GitHub Pages.',
-      ru: 'Лёгкая веб-утилита, которая разбивает длинный текст на отдельные блоки под вставку в Notion — без ручного форматирования. Задеплоено на GitHub Pages.',
+      ru: 'Лёгкая веб-утилита, которая разбивает длинный текст на отдельные блоки под вставку в Notion - без ручного форматирования. Задеплоено на GitHub Pages.',
     },
     tags: ['HTML/CSS', 'JavaScript', 'GitHub Pages'],
     links: [
@@ -67,20 +114,15 @@ window.SITE_DATA.projects = [
         href: 'https://github.com/shiyanalex/Notion',
         kind: 'github',
       },
-      {
-        label: { en: 'Demo', ru: 'Демо' },
-        href: 'https://x.com/ImFibzy/status/1920198224079360125',
-        kind: 'demo',
-      },
     ],
   },
   {
     id: 'movie-picker-mvp',
-    index: '04',
+    index: '06',
     title: { en: 'Movie Picker MVP', ru: 'MVP выбора фильма' },
     year: '2025',
     yearGroup: '2025',
-    featured: true,
+    featured: false,
     status: { en: 'Prototype', ru: 'Прототип' },
     description: {
       en: 'Gamified knockout tournament bracket for picking a movie faster; validated through 15+ CustDev user interviews and iterated on real feedback.',
@@ -91,26 +133,21 @@ window.SITE_DATA.projects = [
   },
   {
     id: 'linux-vps-vpn-proxy',
-    index: '05',
+    index: '07',
     title: {
-      en: 'Linux VPS, VPN & Proxy Toggle',
-      ru: 'Linux VPS, VPN и Proxy Toggle',
+      en: 'Linux VPS & VPN',
+      ru: 'Linux VPS и VPN',
     },
     year: '2025–2026',
     yearGroup: '2026',
     featured: false,
     status: { en: 'Infra', ru: 'Инфра' },
     description: {
-      en: 'Self-hosted Linux VPS managed over SSH with custom VPN routing and proxy setup, plus an adapted Chrome Manifest V3 extension (proxy-toggle) and shell configs.',
-      ru: 'Личный Linux VPS под управлением по SSH с настройкой VPN-маршрутизации и прокси, а также адаптированный форк Chrome-расширения Manifest V3 (proxy-toggle) и конфиги окружения.',
+      en: 'Self-hosted Linux VPS managed over SSH with custom VPN routing, cascading proxy setup, and shell configs.',
+      ru: 'Личный Linux VPS под управлением по SSH с настройкой VPN-маршрутизации, каскадного прокси и конфигов окружения.',
     },
-    tags: ['Linux', 'SSH', 'Networking', 'Chrome MV3'],
+    tags: ['Linux', 'SSH', 'Networking'],
     links: [
-      {
-        label: { en: 'proxy-toggle', ru: 'proxy-toggle' },
-        href: 'https://github.com/shiyanalex/proxy-toggle',
-        kind: 'github',
-      },
       {
         label: { en: 'config', ru: 'config' },
         href: 'https://github.com/shiyanalex/config',
@@ -120,7 +157,7 @@ window.SITE_DATA.projects = [
   },
   {
     id: 'bip39-cpp',
-    index: '06',
+    index: '08',
     title: { en: 'BIP39 Implementation', ru: 'Реализация BIP39' },
     year: '2025',
     yearGroup: '2025',
@@ -141,7 +178,7 @@ window.SITE_DATA.projects = [
   },
   {
     id: 'mipt-notes-webhost',
-    index: '07',
+    index: '09',
     title: {
       en: 'MIPT C++ Notes & Early Webhost',
       ru: 'Конспекты МФТИ по C++ и ранний Webhost',

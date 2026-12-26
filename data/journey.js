@@ -28,7 +28,7 @@ window.SITE_DATA.journey = [
         { text: 'Adapted the Chrome Manifest V3 extension ', emphasis: 'proxy-toggle', after: ' for fast proxy switching.' },
       ],
       ru: [
-        { text: 'Ежедневный процесс на связке ', emphasis: 'T3 Code, Antigravity и MCP', after: ' (ранее Cursor).' },
+        { text: 'Ежедневный процесс на связке ', emphasis: 'T3 Code (Antigravity и Claude Code)', after: '.' },
         { text: 'Поддержка личного ', emphasis: 'Linux VPS с VPN и прокси-маршрутизацией', after: ' по SSH.' },
         { text: 'Адаптация Chrome-расширения Manifest V3 ', emphasis: 'proxy-toggle', after: ' для быстрого переключения прокси.' },
       ],
@@ -73,15 +73,15 @@ window.SITE_DATA.journey = [
     year: '2026',
     period: { en: 'Sep 2026 — Present', ru: 'Сен 2026 — сейчас' },
     title: {
-      en: 'Returned to BSc Applied Mathematics & CS',
-      ru: 'Возвращение на ПМИ (бакалавриат)',
+      en: 'Switched to Applied Math & CS',
+      ru: 'Перевод на ПМИ',
     },
     org: { en: 'RUDN University', ru: 'РУДН' },
     location: { en: 'Moscow', ru: 'Москва' },
     category: 'education',
     summary: {
-      en: 'Resumed Applied Mathematics & Computer Science (expected 2029) with a light course schedule that leaves full capacity for full-time engineering work.',
-      ru: 'Продолжил обучение на направлении «Прикладная математика и информатика» (выпуск 2029). Гибкая нагрузка позволяет полностью вкладываться в фулл-тайм работу.',
+      en: 'Switched to Applied Math & Computer Science (expected 2029) with a light course schedule that leaves full capacity for full-time engineering work.',
+      ru: 'Перевёлся на вечернее отделение ПМИ (выпуск 2029). Гибкая нагрузка позволяет полностью вкладываться в фулл-тайм работу.',
     },
     tags: ['Applied Math', 'CS'],
   },
@@ -90,8 +90,8 @@ window.SITE_DATA.journey = [
     year: '2025',
     period: { en: 'Jul 2025 — Jul 2026', ru: 'Июл 2025 — Июл 2026' },
     title: {
-      en: 'Mandatory Military Service — Built an Internal Micro-Store',
-      ru: 'Срочная служба — запуск внутренней торговой точки',
+      en: 'Mandatory Military Service - Built an Internal Micro-Store',
+      ru: 'Срочная служба - запуск внутренней торговой точки',
     },
     location: { en: 'Russia', ru: 'РФ' },
     category: 'operations',
@@ -110,7 +110,7 @@ window.SITE_DATA.journey = [
       ],
     },
     note: {
-      en: 'Zero-to-one operations under strict real-world constraints — taught me to spot bottlenecks and execute fast without waiting for permission.',
+      en: 'Zero-to-one operations under strict real-world constraints - taught me to spot bottlenecks and execute fast without waiting for permission.',
       ru: 'Операционка с нуля в жёстких реальных ограничениях: научила быстро находить узкие места и доводить процесс до результата.',
     },
     tags: ['Operations', 'Zero-to-One', 'Negotiation'],
@@ -131,13 +131,13 @@ window.SITE_DATA.journey = [
     },
     highlights: {
       en: [
-        { text: 'Built ', emphasis: 'Connections RU', after: ' — Russian NYT Connections clone with Gemini REST API puzzle generation.' },
+        { text: 'Built ', emphasis: 'Connections RU', after: ' - Russian NYT Connections clone with Gemini REST API puzzle generation.' },
         { text: 'Shipped ', emphasis: 'Notion Text Splitter', after: ' on GitHub Pages to automate splitting long notes into Notion blocks.' },
         { text: 'Implemented ', emphasis: 'BIP39', after: ' mnemonic generation in C++.' },
         { text: 'Prototyped a ', emphasis: 'Movie Picker tournament bracket', after: ' and ran 15+ CustDev interviews to refine it.' },
       ],
       ru: [
-        { text: 'Собрал ', emphasis: 'Connections RU', after: ' — русскоязычную версию игры NYT с генерацией головоломок через Gemini REST API.' },
+        { text: 'Собрал ', emphasis: 'Connections RU', after: ' - русскоязычную версию игры NYT с генерацией головоломок через Gemini REST API.' },
         { text: 'Запустил ', emphasis: 'Notion Text Splitter', after: ' на GitHub Pages для автоматической нарезки текста на блоки Notion.' },
         { text: 'Реализовал стандарт ', emphasis: 'BIP39', after: ' (мнемонические фразы) на C++.' },
         { text: 'Сделал прототип ', emphasis: 'выбора фильма (турнирная сетка)', after: ' и провёл 15+ CustDev-интервью.' },
@@ -162,7 +162,7 @@ window.SITE_DATA.journey = [
     location: { en: 'Moscow', ru: 'Москва' },
     category: 'operations',
     summary: {
-      en: 'Worked live venues as assistant event manager, administrator, and coordinator — heavy on fast communication, teamwork, and hitting strict run-of-show deadlines.',
+      en: 'Worked live venues as assistant event manager, administrator, and coordinator - heavy on fast communication, teamwork, and hitting strict run-of-show deadlines.',
       ru: 'Работал на живых площадках как ассистент ивент-менеджера, администратор и координатор: плотная командная работа, живое общение и жёсткие тайминги.',
     },
     highlights: {
@@ -184,8 +184,8 @@ window.SITE_DATA.journey = [
     year: '2024',
     period: { en: '2024', ru: '2024' },
     title: {
-      en: 'Garnet Case Club — Fast Track',
-      ru: 'Кейс-клуб Garnet — Fast Track',
+      en: 'Garnet Case Club - Fast Track',
+      ru: 'Кейс-клуб Garnet - Fast Track',
     },
     org: { en: 'State University of Management (GUU)', ru: 'ГУУ' },
     location: { en: 'Moscow', ru: 'Москва' },
@@ -201,8 +201,8 @@ window.SITE_DATA.journey = [
     year: '2023',
     period: { en: 'Oct — Nov 2023', ru: 'Окт — Ноя 2023' },
     title: {
-      en: 'ICPC 2023 — Moscow Quarterfinals (MIPT)',
-      ru: 'ICPC 2023 — четвертьфинал Москвы (МФТИ)',
+      en: 'ICPC 2023 - Moscow Quarterfinals (MIPT)',
+      ru: 'ICPC 2023 - четвертьфинал Москвы (МФТИ)',
     },
     location: { en: 'Moscow', ru: 'Москва' },
     category: 'milestone',
@@ -220,8 +220,8 @@ window.SITE_DATA.journey = [
     year: '2021',
     period: { en: 'Sep 2021 — Feb 2024', ru: 'Сен 2021 — Фев 2024' },
     title: {
-      en: 'BSc Applied Mathematics & CS',
-      ru: 'Прикладная математика и информатика',
+      en: 'BSc Mathematics',
+      ru: 'Бакалавриат Математика',
     },
     org: { en: 'RUDN University', ru: 'РУДН' },
     location: { en: 'Moscow', ru: 'Москва' },
@@ -250,8 +250,8 @@ window.SITE_DATA.journey = [
     location: { en: 'Warsaw', ru: 'Варшава' },
     category: 'education',
     summary: {
-      en: 'First year of Computer Science in Warsaw (in English) — foundation in CS and living/studying in an international environment.',
-      ru: 'Первый курс Computer Science на английском языке в Варшаве — база по CS и опыт учёбы в международной среде.',
+      en: 'First year of Computer Science in Warsaw (in English) - foundation in CS and living/studying in an international environment.',
+      ru: 'Первый курс Computer Science на английском языке в Варшаве - база по CS и опыт учёбы в международной среде.',
     },
     tags: ['Computer Science', 'English'],
   },
@@ -260,8 +260,8 @@ window.SITE_DATA.journey = [
     year: '2019',
     period: { en: 'Feb 2019 — Jul 2020', ru: 'Фев 2019 — Июл 2020' },
     title: {
-      en: 'Apex Legends — Semi-Pro',
-      ru: 'Apex Legends — semi-pro уровень',
+      en: 'Apex Legends - Semi-Pro',
+      ru: 'Apex Legends - semi-pro уровень',
     },
     category: 'milestone',
     summary: {

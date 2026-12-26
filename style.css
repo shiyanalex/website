@@ -12,6 +12,13 @@
   --emerald-text: #059669;
   --font-sans: 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --font-mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --text-tag: 12px;
+  --text-label: 13px;
+  --text-caption: 14px;
+  --text-body: 15px;
+  --text-tagline: 16px;
+  --text-heading: 20px;
+  --text-title: 25px;
 }
 
 :root.dark {
@@ -217,7 +224,7 @@ button {
 }
 
 .brand {
-  font-size: 18px;
+  font-size: var(--text-heading);
   font-weight: 600;
   letter-spacing: -0.02em;
   border-radius: 4px;
@@ -232,7 +239,7 @@ button {
   display: flex;
   align-items: center;
   gap: 14px;
-  font-size: 14px;
+  font-size: var(--text-body);
 }
 
 .nav__link {
@@ -279,7 +286,7 @@ button {
   padding: 4px 6px;
   border-radius: 6px;
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: var(--text-tag);
   text-transform: uppercase;
   letter-spacing: 0.04em;
   color: var(--muted);
@@ -363,7 +370,7 @@ button {
   align-items: center;
   justify-content: center;
   font-family: var(--font-mono);
-  font-size: 20px;
+  font-size: var(--text-heading);
   font-weight: 500;
   color: var(--fg);
 }
@@ -389,7 +396,7 @@ button {
   align-items: center;
   gap: 7px;
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: var(--text-label);
   color: var(--muted);
 }
 
@@ -423,7 +430,7 @@ button {
   align-items: center;
   gap: 6px;
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: var(--text-label);
   font-variant-numeric: tabular-nums;
   color: var(--muted);
 }
@@ -436,14 +443,14 @@ button {
 }
 
 .identity__name {
-  font-size: 24px;
+  font-size: var(--text-title);
   font-weight: 700;
   letter-spacing: -0.025em;
   line-height: 1.25;
 }
 
 .identity__role {
-  font-size: 14px;
+  font-size: var(--text-body);
   color: var(--muted);
 }
 
@@ -452,9 +459,19 @@ button {
   display: flex;
   flex-direction: column;
   gap: 12px;
-  font-size: 14px;
+  font-size: var(--text-body);
   line-height: 24px;
   color: color-mix(in srgb, var(--fg) 80%, transparent);
+}
+
+.tagline {
+  margin-top: 16px;
+  padding-left: 12px;
+  border-left: 2px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: var(--text-tagline);
+  line-height: 24px;
+  color: var(--fg);
 }
 
 /* Actions row (harssh.xyz style) */
@@ -474,7 +491,7 @@ button {
   height: 36px;
   padding: 0 16px;
   border-radius: 6px;
-  font-size: 14px;
+  font-size: var(--text-body);
   font-weight: 500;
   white-space: nowrap;
   cursor: pointer;
@@ -563,7 +580,7 @@ button {
 }
 
 .section__title {
-  font-size: 14px;
+  font-size: var(--text-body);
   font-weight: 500;
   letter-spacing: -0.01em;
   color: var(--fg);
@@ -574,7 +591,7 @@ button {
   align-items: center;
   gap: 4px;
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: var(--text-label);
   color: var(--muted);
   transition: color 150ms ease;
 }
@@ -583,12 +600,16 @@ button {
   color: var(--fg);
 }
 
+.section__foot {
+  margin-top: 16px;
+}
+
 /* Now list */
 .dash-list {
   display: flex;
   flex-direction: column;
   gap: 12px;
-  font-size: 14px;
+  font-size: var(--text-body);
   line-height: 1.6;
   color: var(--muted);
 }
@@ -640,19 +661,29 @@ button {
 
 .work-row__idx {
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: var(--text-label);
   color: var(--subtle);
 }
 
 .work-row__title {
-  font-size: 14px;
+  font-size: var(--text-body);
   font-weight: 500;
   letter-spacing: -0.01em;
 }
 
+.work-row__title-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.work-row__title-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .work-row__year {
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: var(--text-tag);
   color: var(--muted);
 }
 
@@ -688,7 +719,7 @@ button {
 .work-row__desc {
   margin-top: 4px;
   padding-left: 24px;
-  font-size: 14px;
+  font-size: var(--text-body);
   line-height: 24px;
   color: var(--muted);
 }
@@ -711,7 +742,7 @@ button {
   border-radius: 4px;
   background: var(--surface);
   font-family: var(--font-mono);
-  font-size: 10.5px;
+  font-size: var(--text-tag);
   color: var(--muted);
 }
 
@@ -719,7 +750,7 @@ button {
   padding: 2px 8px;
   border: 1px solid var(--border);
   background: transparent;
-  font-size: 11px;
+  font-size: var(--text-tag);
   color: color-mix(in srgb, var(--fg) 85%, transparent);
 }
 
@@ -740,12 +771,12 @@ button {
 .toolkit__label {
   padding-top: 2px;
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: var(--text-label);
   color: var(--muted);
 }
 
 .toolkit__interests {
-  font-size: 13.5px;
+  font-size: var(--text-caption);
   line-height: 1.6;
   color: var(--muted);
 }
@@ -753,20 +784,20 @@ button {
 /* Page header (Journey & Projects) */
 .eyebrow {
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: var(--text-label);
   color: var(--muted);
 }
 
 .page-title {
   margin-top: 4px;
-  font-size: 24px;
+  font-size: var(--text-title);
   font-weight: 600;
   letter-spacing: -0.025em;
 }
 
 .page-subtitle {
   margin-top: 10px;
-  font-size: 14px;
+  font-size: var(--text-body);
   line-height: 1.6;
   color: var(--muted);
 }
@@ -797,7 +828,7 @@ button {
   border: 1px solid var(--border);
   border-radius: 999px;
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: var(--text-tag);
   color: var(--muted);
   transition: background 150ms ease, color 150ms ease, border-color 150ms ease;
 }
@@ -853,7 +884,7 @@ button {
   border-radius: 4px;
   background: var(--bg);
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: var(--text-tag);
   font-weight: 500;
   color: var(--muted);
 }
@@ -929,24 +960,24 @@ button {
 
 .timeline__period {
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: var(--text-label);
   color: var(--muted);
 }
 
 .timeline__sep {
-  font-size: 12px;
+  font-size: var(--text-label);
   color: var(--border);
 }
 
 .timeline__location {
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: var(--text-label);
   color: var(--subtle);
 }
 
 .timeline__title {
   margin-top: 6px;
-  font-size: 15.5px;
+  font-size: var(--text-tagline);
   font-weight: 600;
   letter-spacing: -0.015em;
   line-height: 1.35;
@@ -954,14 +985,14 @@ button {
 
 .timeline__org {
   margin-top: 2px;
-  font-size: 12px;
+  font-size: var(--text-label);
   font-weight: 500;
   color: var(--muted);
 }
 
 .timeline__summary {
   margin-top: 8px;
-  font-size: 14px;
+  font-size: var(--text-body);
   line-height: 1.65;
   color: color-mix(in srgb, var(--fg) 85%, transparent);
 }
@@ -971,7 +1002,7 @@ button {
   display: flex;
   flex-direction: column;
   gap: 6px;
-  font-size: 13.5px;
+  font-size: var(--text-caption);
   line-height: 1.6;
   color: var(--muted);
 }
@@ -990,7 +1021,7 @@ button {
   margin-top: 12px;
   padding-left: 12px;
   border-left: 2px solid var(--border);
-  font-size: 13px;
+  font-size: var(--text-caption);
   font-style: italic;
   line-height: 1.6;
   color: var(--muted);
@@ -1017,7 +1048,7 @@ button {
   align-items: center;
   gap: 4px;
   font-family: var(--font-mono);
-  font-size: 11.5px;
+  font-size: var(--text-tag);
   color: var(--fg);
   text-decoration: underline;
   text-decoration-color: var(--border);
@@ -1043,7 +1074,7 @@ button {
   border: 1px solid var(--border);
   border-radius: 999px;
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: var(--text-label);
   transition: background 150ms ease;
 }
 
@@ -1058,7 +1089,7 @@ button {
 .year-group__heading {
   margin-bottom: 16px;
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: var(--text-label);
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: var(--muted);
@@ -1097,14 +1128,14 @@ button {
 }
 
 .project-card__title {
-  font-size: 15px;
+  font-size: var(--text-tagline);
   font-weight: 600;
   letter-spacing: -0.015em;
 }
 
 .project-card__desc {
   margin-top: 8px;
-  font-size: 13.5px;
+  font-size: var(--text-caption);
   line-height: 1.6;
   color: var(--muted);
 }
@@ -1125,7 +1156,7 @@ button {
   justify-content: space-between;
   padding: 16px 20px;
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: var(--text-label);
   color: var(--muted);
 }
 
@@ -1182,15 +1213,15 @@ button {
   }
 
   .clock {
-    font-size: 11px;
+    font-size: var(--text-tag);
   }
 
   .identity__name {
-    font-size: 20px;
+    font-size: var(--text-heading);
   }
 
   .identity__role {
-    font-size: 12px;
+    font-size: var(--text-label);
   }
 }
 
@@ -1202,7 +1233,7 @@ button {
 
   .nav {
     gap: 10px;
-    font-size: 13px;
+    font-size: var(--text-caption);
   }
 }
 

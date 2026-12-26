@@ -5,8 +5,8 @@ window.SITE_DATA = window.SITE_DATA || {};
 
 window.SITE_DATA.ui = {
   titles: {
-    en: 'Aleksandr Shiian — AI Developer & Builder',
-    ru: 'Александр Шиян — AI-разработчик и Product Builder',
+    en: 'Aleksandr Shiian - AI Developer & Builder',
+    ru: 'Александр Шиян - AI-разработчик и Product Builder',
   },
   nav: {
     about: { en: 'about', ru: 'обо мне' },
@@ -19,14 +19,14 @@ window.SITE_DATA.ui = {
     nowTitle: { en: 'now.', ru: 'сейчас.' },
     fullTimeline: { en: 'full timeline', ru: 'весь путь' },
     selectedTitle: { en: 'selected work.', ru: 'избранные проекты.' },
-    allProjects: { en: 'all projects', ru: 'все проекты' },
+    allProjects: { en: 'view all projects', ru: 'смотреть все проекты' },
     toolkitTitle: { en: 'toolkit & interests.', ru: 'инструменты и интересы.' },
     stackLabel: { en: 'stack', ru: 'стек' },
     intoLabel: { en: 'into', ru: 'интересно' },
   },
   journey: {
     eyebrow: { en: 'timeline · 2002 — 2026', ru: 'хронология · 2002 — 2026' },
-    title: { en: 'My journey', ru: 'My journey' },
+    title: { en: 'My journey', ru: 'Мой путь' },
     subtitle: {
       en: '',
       ru: '',
@@ -42,11 +42,11 @@ window.SITE_DATA.ui = {
     },
   },
   projects: {
-    eyebrow: { en: 'archive · 2023 — 2026', ru: 'архив · 2023 — 2026' },
-    title: { en: 'projects.', ru: 'проекты.' },
+    eyebrow: { en: '2023 — 2026', ru: '2023 — 2026' },
+    title: { en: 'Projects archive', ru: 'Архив проектов' },
     subtitle: {
-      en: 'A handful of tools, experiments, and prototypes — mostly built to solve real friction or learn something worth knowing.',
-      ru: 'Небольшой набор утилит, экспериментов и прототипов — без проектов ради галочки, только то, что решало реальную задачу или давало полезный опыт.',
+      en: '',
+      ru: '',
     },
     githubCta: { en: 'github.com/shiyanalex', ru: 'github.com/shiyanalex' },
   },

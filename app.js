@@ -139,7 +139,7 @@
     if (projectTitle) {
       return (
         '<a href="' + esc(link.href) + '" target="_blank" rel="noopener noreferrer" class="icon-btn"' +
-        ' aria-label="' + esc(projectTitle + ' — ' + label) + '"' +
+        ' aria-label="' + esc(projectTitle + ' - ' + label) + '"' +
         ' title="' + esc(label) + '">' +
         icon +
         '</a>'
@@ -168,28 +168,36 @@
 
     var bioHtml = p.bio[l]
       .map(function (paragraph) {
-        return '<p>' + esc(paragraph) + '</p>';
+        return '<p>' + esc(paragraph).replace(/\n/g, '<br>') + '</p>';
       })
       .join('');
 
-    var nowHtml = p.now[l]
-      .map(function (item) {
-        return (
-          '<li>' +
-          '<span aria-hidden="true" class="dash-list__mark">—</span>' +
-          '<span><span class="dash-list__lead">' + esc(item.lead) + ':</span> ' + esc(item.text) + '</span>' +
-          '</li>'
-        );
-      })
-      .join('');
+    var taglineText = p.tagline && p.tagline[l];
+    var taglineHtml = taglineText
+      ? '<p class="tagline">' + esc(taglineText) + '</p>'
+      : '';
 
     var workHtml = featured
       .map(function (project) {
-        var links = project.links
-          .map(function (link) {
-            return renderLinkChip(link, l, project.title[l]);
-          })
-          .join('');
+        var liveLink = project.links.find(function (link) {
+          return link.kind === 'live' || link.kind === 'demo';
+        });
+        var githubLink = project.links.find(function (link) {
+          return link.kind === 'github';
+        });
+        var titleLink = liveLink || githubLink;
+        var titleInner = titleLink
+          ? '<a href="' + esc(titleLink.href) + '" target="_blank" rel="noopener noreferrer" class="work-row__title-link">' +
+            esc(project.title[l]) +
+            '</a>'
+          : esc(project.title[l]);
+        var githubArrow = liveLink && githubLink
+          ? '<a href="' + esc(githubLink.href) + '" target="_blank" rel="noopener noreferrer" class="icon-btn"' +
+            ' aria-label="' + esc(project.title[l] + ' - GitHub') + '"' +
+            ' title="GitHub">' +
+            ICONS.arrowUpRight +
+            '</a>'
+          : '';
         var tags = project.tags
           .map(function (tag) {
             return '<span class="tag">' + esc(tag) + '</span>';
@@ -201,21 +209,15 @@
           '<div class="work-row__top">' +
           '<div class="work-row__title-wrap">' +
           '<span class="work-row__idx">' + esc(project.index) + '</span>' +
-          '<h3 class="work-row__title">' + esc(project.title[l]) + '</h3>' +
+          '<h3 class="work-row__title">' + titleInner + '</h3>' +
           '<span class="work-row__year">' + esc(project.year) + '</span>' +
           '</div>' +
-          (links ? '<div class="icon-links">' + links + '</div>' : '') +
+          (githubArrow ? '<div class="icon-links">' + githubArrow + '</div>' : '') +
           '</div>' +
           '<p class="work-row__desc">' + esc(project.description[l]) + '</p>' +
           '<div class="tags work-row__tags">' + tags + '</div>' +
           '</article>'
         );
-      })
-      .join('');
-
-    var stackHtml = DATA.toolkit.stack
-      .map(function (item) {
-        return '<span class="tag tag--outline">' + esc(item) + '</span>';
       })
       .join('');
 
@@ -263,6 +265,7 @@
 
       '<section class="section section--hero">' +
       '<div class="bio">' + bioHtml + '</div>' +
+      taglineHtml +
 
       '<div class="actions">' +
       '<a href="' + esc(p.telegram.url) + '" target="_blank" rel="noopener noreferrer" class="btn btn--primary" title="' + esc(p.telegram.handle) + '">' +
@@ -281,38 +284,12 @@
 
       '<section class="section">' +
       '<div class="section__head">' +
-      '<h2 class="section__title">' + esc(u.home.nowTitle[l]) + '</h2>' +
-      '<a href="#/journey" class="section__more"><span>' + esc(u.home.fullTimeline[l]) + '</span>' + ICONS.arrowRight + '</a>' +
-      '</div>' +
-      '<ul class="dash-list">' + nowHtml + '</ul>' +
-      '</section>' +
-
-      renderDivider() +
-
-      '<section class="section">' +
-      '<div class="section__head">' +
       '<h2 class="section__title">' + esc(u.home.selectedTitle[l]) + '</h2>' +
-      '<a href="#/projects" class="section__more"><span>' + esc(u.home.allProjects[l]) + '</span>' + ICONS.arrowRight + '</a>' +
       '</div>' +
       '<div class="work-list">' + workHtml + '</div>' +
-      '</section>' +
-
-      renderDivider() +
-
-      '<section class="section">' +
-      '<div class="section__head">' +
-      '<h2 class="section__title">' + esc(u.home.toolkitTitle[l]) + '</h2>' +
+      '<div class="section__foot">' +
+      '<a href="#/projects" class="section__more"><span>' + esc(u.home.allProjects[l]) + '</span>' + ICONS.arrowRight + '</a>' +
       '</div>' +
-      '<dl class="toolkit">' +
-      '<div class="toolkit__row">' +
-      '<dt class="toolkit__label">' + esc(u.home.stackLabel[l]) + '</dt>' +
-      '<dd class="tags">' + stackHtml + '</dd>' +
-      '</div>' +
-      '<div class="toolkit__row">' +
-      '<dt class="toolkit__label">' + esc(u.home.intoLabel[l]) + '</dt>' +
-      '<dd class="toolkit__interests">' + esc(DATA.toolkit.interests[l].join(' · ')) + '</dd>' +
-      '</div>' +
-      '</dl>' +
       '</section>'
     );
   }
@@ -366,7 +343,7 @@
             entry.highlights[l]
               .map(function (h) {
                 return (
-                  '<li><span aria-hidden="true" class="dash-list__mark">—</span><span>' +
+                  '<li><span aria-hidden="true" class="dash-list__mark">-</span><span>' +
                   esc(h.text) +
                   (h.emphasis ? '<strong>' + esc(h.emphasis) + '</strong>' : '') +
                   esc(h.after || '') +
